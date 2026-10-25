@@ -1,0 +1,21 @@
+# dependencies and builds
+node_modules
+.next
+.next-dev
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets (Stripe key lives here)
+.env*.local
+
+# local tooling and working material, not part of the site
+.claude/
+reference/
+ANALYSIS.md
+# separate Remotion video project with its own repository
+reel/
+
+# OS / editor
+.DS_Store
+Thumbs.db
