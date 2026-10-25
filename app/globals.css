@@ -1024,6 +1024,15 @@ main {
   color: var(--ink-faint);
   font-size: 12px;
 }
+.footer__sponsor {
+  display: block;
+  margin-top: 6px;
+  letter-spacing: 0.04em;
+}
+.footer__sponsor strong {
+  color: var(--ink-soft);
+  font-weight: 500;
+}
 .footer__word {
   font-family: var(--serif);
   font-weight: 300;

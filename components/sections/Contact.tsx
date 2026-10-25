@@ -93,7 +93,12 @@ export default function Contact() {
 
       <footer className="footer">
         <Logo withWordmark />
-        <span>© {new Date().getFullYear()} HORAE Atelier de Parfum. Made in small batches.</span>
+        <span>
+          © {new Date().getFullYear()} HORAE Atelier de Parfum. Made in small batches.
+          <span className="footer__sponsor">
+            Sponsored by <strong>Nova Labs Group</strong>
+          </span>
+        </span>
         <span>All scents 50 ml · Eau de Parfum</span>
       </footer>
     </section>
