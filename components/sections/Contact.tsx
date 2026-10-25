@@ -96,7 +96,10 @@ export default function Contact() {
         <span>
           © {new Date().getFullYear()} HORAE Atelier de Parfum. Made in small batches.
           <span className="footer__sponsor">
-            Sponsored by <strong>Nova Labs Group</strong>
+            Sponsored by{" "}
+            <a href="https://novalabsgroup.art/" target="_blank" rel="noopener">
+              Nova Labs Group
+            </a>
           </span>
         </span>
         <span>All scents 50 ml · Eau de Parfum</span>

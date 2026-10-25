@@ -1029,9 +1029,17 @@ main {
   margin-top: 6px;
   letter-spacing: 0.04em;
 }
-.footer__sponsor strong {
+.footer__sponsor a {
   color: var(--ink-soft);
   font-weight: 500;
+  border-bottom: 1px solid var(--line);
+  transition:
+    color 0.3s,
+    border-color 0.3s;
+}
+.footer__sponsor a:hover {
+  color: var(--ink);
+  border-color: var(--accent);
 }
 .footer__word {
   font-family: var(--serif);
